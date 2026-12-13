@@ -12,22 +12,22 @@
 
 ## 📂 Topic-Wise Problems
 
-- [data structures](#data-structures) (1)
-- [implementation](#implementation) (1)
+- [greedy](#greedy) (1)
+- [sortings](#sortings) (1)
 
 ---
 
-### data structures
+### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.cpp) |
+| 2292G | [Soft Memories](https://codeforces.com/contest/2292/problem/G) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2292/G%20-%20Soft%20Memories/solution.cpp) |
 
-### implementation
+### sortings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.cpp) |
+| 2292G | [Soft Memories](https://codeforces.com/contest/2292/problem/G) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2292/G%20-%20Soft%20Memories/solution.cpp) |
 
 ---
 

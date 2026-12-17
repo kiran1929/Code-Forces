@@ -6,24 +6,53 @@
 
 | Total Problems | Topics |
 |---|---|
-| 4 | 4 |
+| 5 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [binary search](#binary-search) (1)
+- [brute force](#brute-force) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
+- [dfs and similar](#dfs-and-similar) (1)
+- [graphs](#graphs) (1)
 - [greedy](#greedy) (4)
-- [math](#math) (2)
+- [math](#math) (3)
+- [number theory](#number-theory) (1)
 - [sortings](#sortings) (1)
 
 ---
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2296B | [Broken Log](https://codeforces.com/contest/2296/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2296/B%20-%20Broken%20Log/solution.cpp) |
+
+### brute force
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2296B | [Broken Log](https://codeforces.com/contest/2296/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2296/B%20-%20Broken%20Log/solution.cpp) |
 
 ### constructive algorithms
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1794B | [Not Dividing](https://codeforces.com/contest/1794/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1794/B%20-%20Not%20Dividing/solution.cpp) |
+
+### dfs and similar
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2296B | [Broken Log](https://codeforces.com/contest/2296/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2296/B%20-%20Broken%20Log/solution.cpp) |
+
+### graphs
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2296B | [Broken Log](https://codeforces.com/contest/2296/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2296/B%20-%20Broken%20Log/solution.cpp) |
 
 ### greedy
 
@@ -40,6 +69,13 @@
 |---|---------|------------|----------|
 | 1726A | [Mainak and Array](https://codeforces.com/contest/1726/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1726/A%20-%20Mainak%20and%20Array/solution.cpp) |
 | 1794B | [Not Dividing](https://codeforces.com/contest/1794/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1794/B%20-%20Not%20Dividing/solution.cpp) |
+| 2296B | [Broken Log](https://codeforces.com/contest/2296/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2296/B%20-%20Broken%20Log/solution.cpp) |
+
+### number theory
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2296B | [Broken Log](https://codeforces.com/contest/2296/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/2296/B%20-%20Broken%20Log/solution.cpp) |
 
 ### sortings
 

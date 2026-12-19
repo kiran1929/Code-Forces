@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 73 | 18 |
+| 75 | 18 |
 
 ---
 
@@ -23,8 +23,8 @@
 - [games](#games) (3)
 - [geometry](#geometry) (1)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (30)
-- [implementation](#implementation) (18)
+- [greedy](#greedy) (32)
+- [implementation](#implementation) (19)
 - [math](#math) (39)
 - [number theory](#number-theory) (9)
 - [sortings](#sortings) (7)
@@ -141,6 +141,8 @@
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/50/A%20-%20Domino%20piling/solution.c) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/231/A%20-%20Team/solution.c) |
 | 1421A | [XORwice](https://codeforces.com/contest/1421/problem/A) | 800 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/1421/A%20-%20XORwice/solution.c) |
+| 1666D | [Deletive Editing](https://codeforces.com/contest/1666/problem/D) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1666/D%20-%20Deletive%20Editing/solution.cpp) |
+| 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.cpp) |
 | 1679A | [AvtoBus](https://codeforces.com/contest/1679/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1679/A%20-%20AvtoBus/solution.cpp) |
 | 1696B | [NIT Destroys the Universe](https://codeforces.com/contest/1696/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1696/B%20-%20NIT%20Destroys%20the%20Universe/solution.cpp) |
 | 1726A | [Mainak and Array](https://codeforces.com/contest/1726/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1726/A%20-%20Mainak%20and%20Array/solution.cpp) |
@@ -175,6 +177,7 @@
 |---|---------|------------|----------|
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/158/A%20-%20Next%20Round/solution.c) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.c) |
+| 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.cpp) |
 | 1766A | [Extremely Round](https://codeforces.com/contest/1766/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1766/A%20-%20Extremely%20Round/solution.cpp) |
 | 1788A | [One and Two](https://codeforces.com/contest/1788/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1788/A%20-%20One%20and%20Two/solution.cpp) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.cpp) |

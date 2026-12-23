@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 77 | 18 |
+| 78 | 18 |
 
 ---
 
@@ -25,7 +25,7 @@
 - [graphs](#graphs) (1)
 - [greedy](#greedy) (33)
 - [implementation](#implementation) (20)
-- [math](#math) (40)
+- [math](#math) (41)
 - [number theory](#number-theory) (9)
 - [sortings](#sortings) (8)
 - [strings](#strings) (5)
@@ -208,6 +208,7 @@
 | 318A | [Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/318/A%20-%20Even%20Odds/solution.c) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/617/A%20-%20Elephant/solution.c) |
 | 1421A | [XORwice](https://codeforces.com/contest/1421/problem/A) | 800 | [GNU C11](https://github.com/kiran1929/Code-Forces/blob/HEAD/1421/A%20-%20XORwice/solution.c) |
+| 1607B | [Odd Grasshopper](https://codeforces.com/contest/1607/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1607/B%20-%20Odd%20Grasshopper/solution.cpp) |
 | 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1624/B%20-%20Make%20AP/solution.cpp) |
 | 1679A | [AvtoBus](https://codeforces.com/contest/1679/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1679/A%20-%20AvtoBus/solution.cpp) |
 | 1726A | [Mainak and Array](https://codeforces.com/contest/1726/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/kiran1929/Code-Forces/blob/HEAD/1726/A%20-%20Mainak%20and%20Array/solution.cpp) |
